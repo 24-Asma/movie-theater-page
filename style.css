@@ -1,0 +1,87 @@
+ul{
+    display:flex;
+    gap:40px;
+    flex-direction: row;
+    list-style: none;
+    justify-content:satrt;
+}
+body{
+    background-color: rgb(6, 6, 15);
+    color:white;
+}
+button{
+    background-color: rgb(160, 11, 11);
+    border:none;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    padding:10px 20px;
+}
+button:hover{
+    background-color:black;
+    color: rgb(160, 11, 11);
+}
+h1{
+    font-family: 'Bebas Neue', cursive;
+    font-size: 3em;
+    text-align: center;
+}
+.nav_links a{
+    color: rgb(160, 11, 11);
+}
+.nav_links a:hover{
+    color: white;
+}
+#home{
+    height: 40vh;
+    background-image: url("c1photo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat:no-repeat;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color:white;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 1.3rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+    border:none;
+}
+@media(min-width:768px){
+    #home{
+        height: 60vh;
+        font-size: 1.5rem; 
+    }
+}
+.movie_container{
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+}
+.card{
+    background-color:rgb(43, 6, 28);
+    border-radius: 20px;
+    padding: 20px;
+}
+.card img{
+    width: 100%;
+    height:auto;
+    object-fit: cover;
+    display: block;
+}
+@media(min-width:768px){
+    .movie_container{
+        flex-direction: row;
+        
+    }
+}
+#about{ 
+    padding: 20px;
+}
+footer:hover{
+    color:rgb(160, 11, 11);;
+}
